@@ -27,5 +27,4 @@ available thread.
 %files
 %doc CHANGELOG.txt README.rst
 %{python_sitelib}/threadpool.py
-%{python_sitelib}/__pycache__/threadpool*
 %{python_sitelib}/threadpool-%{version}*.egg-info
