@@ -1,10 +1,10 @@
 Summary:	Easy to use object-oriented thread pool framework
 Name:		python-threadpool
 Version:	1.3.2
-Release:	1
+Release:	2
 License:	MIT
 Group:		Development/Python
-URL:		http://chrisarndt.de/projects/threadpool/
+URL:		https://pypi.org/project/threadpool/
 Source0:	https://files.pythonhosted.org/packages/1f/0f/e14266504330f08e8cddfe1bc03198a94193770c6740a4836985e8a64b5f/threadpool-%{version}.tar.bz2
 BuildRequires:	python%{pyver}dist(setuptools)
 BuildArch:	noarch
